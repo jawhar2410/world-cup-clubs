@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.left-section,
+.right-section {
+  padding: 1rem;
+  text-align: center;
+}
+
+.left-section {
+  flex: 2; /* Donner plus d'espace à la partie gauche */
+ 
+}
+
+.left-section .text-container {
+  max-width: 600px; /* Réduire la largeur du texte */
+  margin: 0 auto; /* Centrer le conteneur de texte */
+}
+
+.right-section {
+  flex: 1; /* Réduire la largeur de la partie droite */
+}
+
+.trophy-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.discover-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  background-color: gold; /* Couleur or */
+  border: none;
+  color: #000;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.right-section .image-container img {
+  width: 100%; 
+  max-width: 400px; /* Réduire la taille maximale des images */
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+ 
+}
+
+.left-section img {
+  width: 100%;
+  max-width: 700px; 
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Media queries pour rendre la page responsive */
+@media (max-width: 768px) {
+  
+  .main-content {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .left-section img, .right-section .image-container img {
+    width: 100%;
+    max-width: 300px; /* Réduire la taille maximale des images */
+    height: auto;
+  }
+
+  .left-section, .right-section {
+    padding: 0.5rem;
+  }
+
+  .trophy-logo {
+    font-size: 1.5rem;
+  }
+
+  .discover-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+ 
+  .main-content {
+    padding: 0.5rem;
+  }
+
+  .trophy-logo {
+    font-size: 1.25rem;
+  }
+
+  .discover-btn {
+    font-size: 0.875rem;
+  }
+
+  .left-section img, .right-section .image-container img {
+    width: 100%;
+    max-width: 250px; /* Réduire la taille maximale des images */
+    height: auto;
+  }
+}

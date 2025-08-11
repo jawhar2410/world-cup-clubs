@@ -1,0 +1,238 @@
+.admin-container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1a1a1a;
+    min-height: 100vh;
+  }
+  
+  .admin-status {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .admin-status span {
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    border-bottom: 2px solid grey;
+    transition: color 0.3s, border-bottom-color 0.3s;
+  }
+  
+  .admin-status span.active {
+    color: gold;
+    border-bottom-color: gold;
+  }
+  
+  .admin-status span:hover {
+    color: #d4af37;
+  }
+  
+  .admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+  
+  .admin-table th, .admin-table td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #444;
+    color: white;
+  }
+  
+  .admin-table th {
+    background-color: #333;
+    color: gold;
+  }
+  
+  .admin-table td .btn-action {
+    margin-right: 5px;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-weight: bold;
+    border: 1px solid;
+  }
+  
+  .admin-table td .btn-accept {
+    background-color: gold;
+    color: black;
+  }
+  
+  .admin-table td .btn-decline {
+    background-color: black;
+    color: white;
+  }
+  
+  .admin-table td .btn-details {
+    background-color: black;
+    color: gold;
+    border: 1px solid gold;
+  }
+  
+  .admin-table td .btn-action:hover {
+    opacity: 0.8;
+  }
+  
+  .admin-container .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .admin-container .pagination button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    background-color: gold;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .admin-container .pagination button.active {
+    background-color: #d4af37;
+  }
+  
+  .admin-container .pagination button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  /* Modale des détails */
+.details-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* Assure qu'il n'y a pas de défilement de l'arrière-plan */
+}
+
+.details-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  color: #000;
+  max-height: 80vh; /* Limite la hauteur de la modale */
+  overflow-y: auto; /* Permet le défilement vertical si nécessaire */
+}
+
+.details-content h2 {
+  margin-bottom: 20px;
+}
+
+.details-content p {
+  margin-bottom: 10px;
+}
+
+.details-content img {
+  max-width: 100%;
+  max-height: 300px;
+  margin: 10px 0;
+}
+
+.details-close-btn {
+  background-color: gold;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.details-close-btn:hover {
+  background-color: #d4af37;
+}
+
+  
+  @media (max-width: 768px) {
+    .admin-table {
+      font-size: 0.8em;
+    }
+  }
+  
+  .admin-status span.active::after {
+    content: "";
+    display: block;
+    margin: auto;
+    height: 2px;
+    width: 100%;
+    background-color: gold;
+  }
+  
+  .admin-status span {
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    border-bottom: 2px solid grey;
+    transition: color 0.3s, border-bottom-color 0.3s;
+  }
+  
+  .admin-status span.active {
+    color: gold;
+    border-bottom-color: gold;
+  }
+  
+  .admin-status span:hover {
+    color: #d4af37;
+  }
+  /* Modale d'acceptation/refus */
+.action-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .action-modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    color: #000;
+  }
+  
+  .action-modal .btn-confirm {
+    background-color: gold;
+    color: black;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .action-modal .btn-cancel {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .action-modal .btn-confirm:hover, .action-modal .btn-cancel:hover {
+    opacity: 0.8;
+  }
+  
+ 

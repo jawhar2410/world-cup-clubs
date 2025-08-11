@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #000;
+    color: #fff;
+  }
+  
+  .packs-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #000;
+    color: #fff;
+  }
+  
+  .packs-card {
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 10px;
+    position: relative;
+    gap: 20px;
+  }
+  
+  .packs-card::after {
+    content: '';
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+  }
+  
+  .packs-image-container {
+    display: flex;
+    margin-top: 50px;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    overflow: hidden;
+  }
+  
+  .packs-image {
+    width: 70%;
+    height: auto;
+    object-fit: cover;
+    border: 2px solid gold;
+    border-radius: 10px;
+  }
+  
+  .packs-price {
+    color: gold;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center; /* Centrer le prix */
+    margin-top: 10px;
+  }
+  
+  .packs-content {
+    flex: 2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .packs-content h2 {
+    font-size: 24px;
+    color: gold;
+    margin-bottom: 10px;
+  }
+  
+  .packs-content p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #fff;
+  }
+  
+  .packs-button {
+    padding: 10px 20px;
+    background-color: #000;
+    color: gold;
+    border: 2px solid gold;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .packs-button:hover {
+    background-color: #d4af37;
+  }
+  
+  .packs-divider {
+    height: 0.5px;
+    background-color: #fff;
+    margin: 20px 0;
+  }
+  .reserve-btn {
+    display: block;
+    margin: 20px auto; /* Centre le bouton horizontalement */
+    width: 250px; /* Augmente la largeur du bouton */
+    padding: 15px 20px; /* Augmente le padding pour plus de clarté */
+    background-color: gold;
+    color: black;
+    border: none; /* Retire la bordure pour un design plus épuré */
+    border-radius: 25px;
+    font-size: 1.2em; /* Augmente la taille de la police */
+    font-weight: bold; /* Met en gras le texte du bouton */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s; /* Ajoute une transition pour l'effet de survol */
+    text-decoration: none;
+    text-align: center; /* Centre le texte à l'intérieur du bouton */
+  }
+  
+  .reserve-btn:hover {
+    background-color: #d4af37;
+    transform: scale(1.05); /* Ajoute un léger agrandissement lors du survol */
+  }
+  
+  
+  /* Media queries pour rendre les packs responsive */
+  @media (max-width: 768px) {
+    .packs-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .packs-card {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .packs-image-container {
+      width: 100%;
+    }
+  
+    .packs-content {
+      width: 100%;
+    }
+  
+    .packs-content h2 {
+      font-size: 20px; /* Réduire la taille de la police sur les écrans plus petits */
+    }
+  
+    .packs-content p {
+      font-size: 14px; /* Réduire la taille de la police sur les écrans plus petits */
+    }
+  
+    .packs-button {
+      padding: 8px 16px; /* Réduire la taille des boutons sur les écrans plus petits */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .packs-card {
+      width: 90%;
+    }
+  
+    .packs-content h2 {
+      font-size: 18px; /* Réduire davantage la taille de la police sur les écrans très petits */
+    }
+  
+    .packs-content p {
+      font-size: 12px; /* Réduire davantage la taille de la police sur les écrans très petits */
+    }
+  
+    .packs-button {
+      padding: 6px 12px; /* Réduire davantage la taille des boutons sur les écrans très petits */
+    }
+  }
+  

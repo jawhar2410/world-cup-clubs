@@ -1,0 +1,200 @@
+.pack-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #1a1a1a;
+}
+
+.pack-card {
+  background-color: rgba(51, 51, 51, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 1200px; /* Réduit la largeur maximale */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.pack-content {
+  display: flex;
+  flex-direction: row; /* Met les éléments côte à côte */
+  gap: 20px;
+}
+
+.image-slider {
+  flex: 1; /* L'image prend 1 part de l'espace */
+}
+
+.pack-details {
+  flex: 1; /* Les détails prennent aussi 1 part */
+  text-align: center; /* Aligne le texte au centre */
+}
+
+h2 {
+  color: gold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.image-slider {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.main-image {
+  width: 100%;
+  height: 400px; /* Ajuste la hauteur automatiquement */
+  max-height: 400px; /* Limite la hauteur maximale */
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid gold;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.thumbnail-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+}
+
+.thumbnail.active {
+  opacity: 1;
+  border: 2px solid gold;
+}
+
+.pack-details {
+  color: white;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.price {
+  color: gold;
+  font-size: 1.4em;
+  text-align: center;
+  margin-bottom: 0px;
+ font-weight: bolder;
+}
+
+.description {
+  color: white;
+  font-size: 1em;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.features-list {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* 3 colonnes maximum */
+  gap: 10px; /* Espacement entre les colonnes */
+  justify-content: center; /* Centrer les colonnes */
+}
+
+.features-list li {
+  padding: 8px;
+  border: 1px solid gold; /* Ajoute une bordure blanche autour de chaque élément */
+  border-radius: 25px;
+  text-align: center; /* Centre le texte à l'intérieur des bordures */
+}
+
+.reserve-btn {
+  display: block;
+  margin: 20px auto; /* Centre le bouton horizontalement */
+  width: 200px; /* Réduit la largeur du bouton */
+  padding: 10px; /* Réduit la hauteur du bouton */
+  background-color: #000;
+  color: gold;
+  border: 2px solid gold;
+  border-radius: 25px;
+  font-size: 1em; /* Ajuste la taille de la police */
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.reserve-btn:hover {
+  background-color: #d4af37;
+}
+
+@media (max-width: 1024px) {
+  .main-image {
+    max-height: 300px; /* Réduit la hauteur maximale sur les écrans plus petits */
+  }
+
+  .thumbnail {
+    width: 70px;
+    height: 50px;
+  }
+
+  .reserve-btn {
+    width: 180px; /* Réduit la largeur du bouton */
+  }
+}
+
+@media (max-width: 768px) {
+  .pack-content {
+    flex-direction: column; /* Empile les éléments verticalement */
+    gap: 10px;
+  }
+
+  .main-image {
+    max-height: 250px; /* Réduit la hauteur maximale */
+  }
+
+  .thumbnail {
+    width: 60px;
+    height: 45px;
+  }
+
+  .reserve-btn {
+    width: 160px; /* Réduit la largeur du bouton */
+  }
+}
+
+@media (max-width: 480px) {
+  .main-image {
+    max-height: 200px; /* Réduit la hauteur maximale */
+  }
+
+  .thumbnail {
+    width: 50px;
+    height: 38px;
+  }
+
+  .reserve-btn {
+    width: 140px; /* Réduit la largeur du bouton */
+  }
+}
